@@ -8,8 +8,7 @@
       "cacheVariables": {
         "BUILD_SHARED_LIBS": "OFF",
         "LUA_USE_READLINE": "OFF",
-        "LUA_USE_CURSES": "OFF",
-        "CMAKE_EXPERIMENTAL_GENERATE_SBOM": "ca494ed3-b261-4205-a01f-603c95e4cae0"
+        "LUA_USE_CURSES": "OFF"
       }
     }
   ],
